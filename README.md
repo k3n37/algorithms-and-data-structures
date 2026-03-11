@@ -1,4 +1,4 @@
-# algorithms-and-data-structures
+# kernel
 
 Focused implementations of core algorithms and data structures with concise engineering notes.
 
@@ -25,7 +25,7 @@ Starter implementation phase with tested examples and a path toward broader cove
 ## Structure
 
 ```text
-algorithms-and-data-structures/
+kernel/
 ├── docs/
 │   └── patterns.md
 ├── src/
