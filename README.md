@@ -8,8 +8,8 @@ Build a compact, credible reference repository for algorithmic patterns that mat
 
 ## Ecosystem role
 
-- Complements `foundations-lab` with more direct implementations
-- Supports `system-design-lab` and `distributed-systems-lab` with reusable primitives
+- Complements `foundry` with more direct implementations
+- Supports `atlas` and `mesh` with reusable primitives
 - Provides interview-grade and production-grade examples without noise
 
 ## Status
@@ -51,9 +51,9 @@ pytest
 
 ## Related repositories
 
-- `foundations-lab`
-- `programming-patterns`
-- `distributed-systems-lab`
+- `foundry`
+- `craft`
+- `mesh`
 
 ## Future direction
 
