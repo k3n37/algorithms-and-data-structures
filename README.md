@@ -1,60 +1,34 @@
 # kernel
 
-Focused implementations of core algorithms and data structures with concise engineering notes.
+## Purpose
+Cover foundational algorithms, data structures, and computational reasoning that support system design and implementation work.
 
-## Mission
+## Why it matters
+When fundamentals are weak, performance, correctness, and system design choices become harder to justify.
 
-Build a compact, credible reference repository for algorithmic patterns that matter in real engineering work: indexing, traversal, ordering, caching, and efficient data access.
+## Scope
+This repo focuses on core implementations and concise explanations of algorithmic patterns. It does not try to be a full theory archive.
 
-## Ecosystem role
+## System Role
+`kernel` is the computer-science foundations layer for the ecosystem. It supports deeper reasoning in architecture, performance, and systems work.
 
-- Complements `foundry` with more direct implementations
-- Supports `atlas` and `mesh` with reusable primitives
-- Provides interview-grade and production-grade examples without noise
+## System Connections
+- Depends on: problem contexts from system and performance repos.
+- Feeds into: `atlas`, `benchmark`, `foundry`.
+- Interacts with: `benchmark`, `mesh`, `craft`.
 
-## Status
+## Core Concepts
+- algorithm design
+- data structures
+- complexity tradeoffs
+- correctness reasoning
+- reusable primitives
 
-Starter implementation phase with tested examples and a path toward broader coverage.
+## Minimal Artifact
+`src/algorithms/top_k.py`, `tests/test_top_k.py`, and `docs/patterns.md` provide the starter algorithm example and explanation.
 
-## Tech stack
+## Notes
+The aim is practical computational grounding that connects back to real system choices.
 
-- Python 3.12
-- `pytest`
-- Markdown
-
-## Structure
-
-```text
-kernel/
-├── docs/
-│   └── patterns.md
-├── src/
-│   └── algorithms/
-│       ├── __init__.py
-│       └── top_k.py
-├── tests/
-│   └── test_top_k.py
-├── .editorconfig
-├── .gitignore
-├── README.md
-└── ROADMAP.md
-```
-
-## Getting started
-
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-pip install pytest
-pytest
-```
-
-## Related repositories
-
-- `foundry`
-- `craft`
-- `mesh`
-
-## Future direction
-
-Add heaps, graphs, tries, interval patterns, and benchmark-backed comparisons where they add real value.
+## Next Steps
+Add more implementations with tests and pair them with performance comparisons where useful.
